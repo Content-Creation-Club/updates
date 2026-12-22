@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1797937695,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261222-RAWHIDE-dash-signed.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "89c37ba7e3de4f038385f5f6e8cf1b9e7171dd9f5066d225ed61e72f047349e3",
+        "size": 1834151001,
+        "url": "https://builds.sandai.me/lineage-24.0-20261222-RAWHIDE-dash-signed.zip"
+      }
+    ],
+    "type": "RAWHIDE",
+    "version": "24.0"
+  },
+  {
     "datetime": 1791718495,
     "files": [
       {
